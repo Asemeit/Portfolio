@@ -1,0 +1,20 @@
+[
+  {
+    "id": "seed-1",
+    "name": "Classmate · USIU-Africa",
+    "role": "Software Engineering peer",
+    "rating": 5,
+    "message": "Precious turns vague project briefs into working apps fast. Clear communicator and solid teammate on group builds.",
+    "date": "2025-11-12",
+    "approved": true
+  },
+  {
+    "id": "seed-2",
+    "name": "Project collaborator",
+    "role": "Product teammate",
+    "rating": 5,
+    "message": "Strong UI sense and follows through. Lecture-to-Lab demos were polished and the handoff docs were easy to follow.",
+    "date": "2026-02-01",
+    "approved": true
+  }
+]

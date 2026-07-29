@@ -1,407 +1,441 @@
 <!DOCTYPE html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Precious Asemeit · Software Engineer</title>
+    <meta
+      name="description"
+      content="Precious Asemeit — Software Engineer in Nairobi building web, mobile, and applied AI products. Open to internships and junior roles."
+    />
+    <meta name="author" content="Precious Asemeit" />
+    <meta property="og:title" content="Precious Asemeit · Software Engineer" />
+    <meta
+      property="og:description"
+      content="Web, mobile, and applied AI projects from Nairobi. Portfolio of FieldMate, Lecture-to-Lab, SIMS, and more."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://asemeit.github.io/Portfolio/" />
+    <meta property="og:image" content="https://asemeit.github.io/Portfolio/profile.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="https://asemeit.github.io/Portfolio/" />
+    <link rel="icon" type="image/png" href="./profile.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/styles/main.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio (Updated)</title>
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <!-- Styles -->
-    <link rel="stylesheet" href="./src/scss/main.scss">
-</head>
-
-<body data-bs-spy="scroll" data-bs-target="#navbar-nav" data-bs-offset="0" tabindex="0">
-
-    <!-- Mobile Nav Toggle -->
-    <i class="bi bi-list mobile-nav-toggle d-xl-none"></i>
-
-    <!-- Header / Sidebar -->
-    <header id="header">
-        <div class="d-flex flex-column">
-
-            <div class="profile">
-                <!-- Profile Image -->
-                <div class="profile-img-container mb-3 text-center">
-                    <img src="profile.png" alt="Profile Image" class="img-fluid rounded-circle">
-                </div>
-                <h1 class="text-light"><a href="index.html">Precious Asemeit</a></h1>
-                <div class="social-links mt-3 text-center">
-                    <a href="#" class="twitter"><i class="bi bi-twitter"></i></a>
-                    <a href="#" class="facebook"><i class="bi bi-facebook"></i></a>
-                    <a href="#" class="instagram"><i class="bi bi-instagram"></i></a>
-                    <a href="#" class="linkedin"><i class="bi bi-linkedin"></i></a>
-                </div>
-            </div>
-
-            <nav id="navbar" class="nav-menu navbar">
-                <ul>
-                    <li><a href="#home" class="nav-link scrollto active"><i class="bi bi-house"></i>
-                            <span>Home</span></a></li>
-                    <li><a href="#about" class="nav-link scrollto"><i class="bi bi-person"></i> <span>About</span></a>
-                    </li>
-                    <li><a href="#skills" class="nav-link scrollto"><i class="bi bi-code-slash"></i>
-                            <span>Skills</span></a></li>
-                    <li><a href="#resume" class="nav-link scrollto"><i class="bi bi-file-earmark-person"></i>
-                            <span>Resume</span></a></li>
-                    <li><a href="#projects" class="nav-link scrollto"><i class="bi bi-hdd-stack"></i>
-                            <span>Portfolio</span></a></li>
-                    <li><a href="#contact" class="nav-link scrollto"><i class="bi bi-envelope"></i>
-                            <span>Contact</span></a></li>
-                </ul>
-            </nav>
-        </div>
-
-        <!-- Dark Mode Toggle (Sidebar Bottom) -->
-        <div class="mt-auto p-3 text-center">
-            <button class="btn btn-sm btn-outline-light rounded-circle" id="theme-toggle">
-                <i class="bi bi-moon-fill"></i>
-            </button>
-        </div>
+    <header class="site-nav" id="site-nav">
+      <div class="container">
+        <a class="brand" href="#top">Precious <span>Asemeit</span></a>
+        <nav aria-label="Primary">
+          <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#work">Work</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <a class="btn btn-primary nav-cta" href="#contact">Hire me</a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Open menu"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
     </header>
 
-    <!-- Main Content -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+    </div>
+
     <main id="main">
-
-        <!-- Hero Section -->
-        <section id="home" class="hero-section d-flex flex-column justify-content-center align-items-center text-white"
-            style="background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80') center center / cover no-repeat;">
-            <div class="hero-container" data-aos="fade-in">
-                <h1>Precious Asemeit</h1>
-                <p>I'm <span class="typed" data-typed-items="Designer, Developer, Freelancer, "></span></p>
-                <div class="mt-4">
-                    <div class="row text-center">
-                        <div class="col-4">
-                            <h3 class="fw-bold text-light mb-0 counter">2+</h3>
-                            <small class="text-white-50">Years</small>
-                        </div>
-                        <div class="col-4">
-                            <h3 class="fw-bold text-light mb-0 counter">5+</h3>
-                            <small class="text-white-50">Projects</small>
-                        </div>
-                        <div class="col-4">
-                            <h3 class="fw-bold text-light mb-0 counter">5+</h3>
-                            <small class="text-white-50">Clients</small>
-                        </div>
-                    </div>
-                </div>
+      <section class="hero" id="top">
+        <div class="hero-bg" aria-hidden="true"></div>
+        <div class="container">
+          <div>
+            <p class="hero-kicker">Nairobi · Open to opportunities</p>
+            <h1 class="hero-name">Precious Asemeit</h1>
+            <p class="hero-role">Software Engineer · Web, Mobile &amp; Applied AI</p>
+            <p class="hero-lead">
+              I design and ship clean, responsive products — from offline-first farmer tools to
+              AI coding labs and inventory systems that solve real problems.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-ember" href="#work">View selected work</a>
+              <a class="btn btn-ghost" href="#contact" style="color: #eef3ef; border-color: rgba(238,243,239,0.35)">
+                Get in touch
+              </a>
             </div>
-        </section>
-
-        <!-- About Section -->
-        <section id="about" class="section is-landing-page">
-            <div class="container">
-                <div class="section-title">
-                    <h2>About</h2>
-                    <p>I am an ambitious entry level developer who builds clean scalable and
-                        responsive applications with care.
-                        I learn fast adapt quickly communicate clearly and turn ideas into reliable solutions that
-                        create real impact for users and teams.</p>
-                </div>
-                <div class="row">
-                    <div class="col-lg-4" data-aos="fade-right">
-                        <img src="profile.png" class="img-fluid" alt="">
-                    </div>
-                    <div class="col-lg-8 pt-4 pt-lg-0 content" data-aos="fade-left">
-                        <h3>UI/UX Designer &amp; Web & App Developer.</h3>
-                        <p class="fst-italic">
-                            Creative developer crafting intuitive UI/UX experiences and
-                            building responsive web and mobile applications with performance accessibility and impact
-                            globally.
-                        </p>
-                        <div class="row">
-                            <div class="col-lg-6">
-                                <ul>
-
-                                    <li><i class="bi bi-chevron-right"></i> <strong>Website:</strong>
-                                        <span>www.example.com</span>
-                                    </li>
-                                    <li><i class="bi bi-chevron-right"></i> <strong>Phone:</strong> <span>+253711368103
-                                   </span></li>
-                                    <li><i class="bi bi-chevron-right"></i> <strong>City:</strong> <span>Nairobi,
-                                            Kenya</span></li>
-                                </ul>
-                            </div>
-                            <div class="col-lg-6">
-                                <ul>
-                                    <li><i class="bi bi-chevron-right"></i> <strong>Age:</strong> <span>21</span></li>
-                                    <li><i class="bi bi-chevron-right"></i> <strong>Degree:</strong>
-                                        <span>Bachelor</span>
-                                    </li>
-                                    <li><i class="bi bi-chevron-right"></i> <strong>Email:</strong>
-                                        <span>pasemeit@gmail.com</span>
-                                    </li>
-                                    <li><i class="bi bi-chevron-right"></i> <strong>Freelance:</strong>
-                                        <span>Available</span>
-                                    </li>
-                                </ul>
-                            </div>
-                        </div>
-                        <p>
-                            I am a passionate developer with a strong interest in crafting user-centered digital
-                            products.
-                            I enjoy transforming ideas and designs into functional, responsive, and accessible
-                            applications across web and mobile platforms.
-                            My approach combines clean code, thoughtful design decisions, and continuous learning.
-
-                            Through hands-on projects and practical experience, I have developed skills in UI/UX design,
-                            frontend development, and application logic. I value collaboration, clear communication, and
-                            attention to detail,
-                            and I am always eager to learn new tools and technologies to improve my work and deliver
-                            better user experiences.
-                        </p>
-                    </div>
-                </div>
+            <div class="hero-meta">
+              <div>
+                <strong>2+</strong>
+                <span>Years building</span>
+              </div>
+              <div>
+                <strong>7+</strong>
+                <span>Shipped projects</span>
+              </div>
+              <div>
+                <strong>USIU-A</strong>
+                <span>BSc Software Engineering</span>
+              </div>
             </div>
-        </section>
+          </div>
+          <div class="hero-portrait">
+            <img src="./profile.png" alt="Portrait of Precious Asemeit" width="680" height="850" />
+          </div>
+        </div>
+      </section>
 
-        <!-- Skills Section -->
-        <section id="skills" class="section is-landing-page">
-            <div class="container">
-                <div class="section-title">
-                    <h2>Skills</h2>
-                    <p>Skilled in crafting intuitive interfaces building scalable systems and delivering digital
-                        solutions.</p>
-                </div>
-                <!-- ... existing skills content ... -->
-                <div class="row">
-                    <div class="col-lg-6 mb-4">
-                        <h4 class="fw-bold mb-4">Design Skills</h4>
-                        <div class="mb-3">
-                            <div class="d-flex justify-content-between">
-                                <span class="fw-bold">Web Design</span>
-                                <span class="text-primary fw-bold">95%</span>
-                            </div>
-                            <div class="progress mt-2" style="height: 8px;">
-                                <div class="progress-bar bg-primary" role="progressbar" style="width: 95%"
-                                    aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
-                            </div>
-                        </div>
-                        <div class="mb-3">
-                            <div class="d-flex justify-content-between">
-                                <span class="fw-bold">Mobile Development</span>
-                                <span class="text-primary fw-bold">80%</span>
-                            </div>
-                            <div class="progress mt-2" style="height: 8px;">
-                                <div class="progress-bar bg-primary" role="progressbar" style="width: 80%"
-                                    aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-lg-6 mb-4">
-                        <h4 class="fw-bold mb-4">Development Skills</h4>
-                        <div class="mb-3">
-                            <div class="d-flex justify-content-between">
-                                <span class="fw-bold">HTML/CSS</span>
-                                <span class="text-primary fw-bold">98%</span>
-                            </div>
-                            <div class="progress mt-2" style="height: 8px;">
-                                <div class="progress-bar bg-primary" role="progressbar" style="width: 98%"
-                                    aria-valuenow="98" aria-valuemin="0" aria-valuemax="100"></div>
-                            </div>
-                        </div>
-                        <div class="mb-3">
-                            <div class="d-flex justify-content-between">
-                                <span class="fw-bold">Java</span>
-                                <span class="text-primary fw-bold">85%</span>
-                            </div>
-                            <div class="progress mt-2" style="height: 8px;">
-                                <div class="progress-bar bg-primary" role="progressbar" style="width: 85%"
-                                    aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+      <section class="section" id="about">
+        <div class="container about-grid reveal">
+          <div class="about-photo">
+            <img src="./profile.png" alt="Precious Asemeit" width="640" height="800" loading="lazy" />
+          </div>
+          <div class="about-copy">
+            <p class="section-label">About</p>
+            <h2 class="section-title">Builder who ships usable software</h2>
+            <p>
+              I’m a junior Software Engineering student at United States International University–Africa.
+              I care about clear UX, reliable code, and products people can actually use — especially
+              in African contexts where offline access and simplicity matter.
+            </p>
+            <p>
+              Comfortable across Android (Java), TypeScript/React web apps, Python/ML experiments,
+              and cloud/security lab work. I learn fast, communicate clearly, and follow through.
+            </p>
+            <ul class="about-facts">
+              <li><strong>Based</strong> Nairobi, Kenya</li>
+              <li><strong>Email</strong> pasemeit@gmail.com</li>
+              <li><strong>Degree</strong> BSc Software Engineering</li>
+              <li><strong>Status</strong> Open to internships &amp; junior roles</li>
+            </ul>
+            <a class="btn btn-primary" href="https://github.com/Asemeit" target="_blank" rel="noopener noreferrer">
+              GitHub profile
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-ink" id="skills">
+        <div class="container reveal">
+          <p class="section-label">Skills</p>
+          <h2 class="section-title">Tools I use to ship</h2>
+          <p class="section-lead">
+            Honest stack — things I’ve used on real projects, not percentage bars.
+          </p>
+          <div class="skill-groups">
+            <div class="skill-group">
+              <h3>Frontend &amp; mobile</h3>
+              <ul class="chips">
+                <li>HTML / CSS</li>
+                <li>JavaScript / TypeScript</li>
+                <li>React</li>
+                <li>Android / Java</li>
+                <li>Responsive UI</li>
+              </ul>
             </div>
-        </section>
-
-        <!-- Resume Section -->
-        <section id="resume" class="section is-landing-page">
-            <div class="container">
-                <div class="section-title">
-                    <h2>Resume</h2>
-                    <p>Junior Software Engineering student with practical experience in Android Development and Machine
-                        Learning through academic projects.</p>
-                </div>
-
-                <div class="row">
-                    <div class="col-lg-6">
-                        <h3 class="resume-title">Education</h3>
-                        <div class="resume-item pb-0">
-                            <h4>Bachelor of Science in Software Engineering</h4>
-                            <h5>Junior Year (Current)</h5>
-                            <p><em>United States International University-Africa</em></p>
-                            <p><strong>GPA:</strong> 3.2</p>
-                        </div>
-
-                        <h3 class="resume-title mt-4">Certifications</h3>
-                        <div class="resume-item pb-0">
-                            <h4>Cisco Networking</h4>
-                            <h5>Completed</h5>
-                            <p><em>Cisco Networking Academy</em></p>
-                            <img src="cert-networking.png" alt="Networking Certificate" class="img-fluid mt-2"
-                                style="max-width: 150px; border-radius: 10px;">
-                        </div>
-                        <div class="resume-item pb-0">
-                            <h4>Python Essentials 1</h4>
-                            <h5>Completed</h5>
-                            <p><em>Cisco Networking Academy</em></p>
-                            <img src="cert-python.png" alt="Python Certificate" class="img-fluid mt-2"
-                                style="max-width: 150px; border-radius: 10px;">
-                        </div>
-
-                        <h3 class="resume-title mt-4">Soft Skills</h3>
-                        <div class="resume-item pb-0">
-                            <ul>
-                                <li>Teamwork & Collaboration</li>
-                                <li>Problem Solving</li>
-                                <li>Effective Communication</li>
-                                <li>Adaptability</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <div class="col-lg-6">
-                        <h3 class="resume-title">Technical Experience</h3>
-                        <div class="resume-item">
-                            <h4>Android Developer (Project)</h4>
-                            <h5>Smart Notes App</h5>
-                            <p><em>Academic Project</em></p>
-                            <ul>
-                                <li>Designed and developed a feature-rich Android application using Java.</li>
-                                <li>Implemented local data persistence using Room Database for offline note storage.
-                                </li>
-                                <li>Focused on clean UI/UX design and efficient state management.</li>
-                            </ul>
-                        </div>
-                        <div class="resume-item">
-                            <h4>Machine Learning Engineer (Project)</h4>
-                            <h5>Happiness Predictor</h5>
-                            <p><em>Academic Project</em></p>
-                            <ul>
-                                <li>Built a predictive model to analyze Digital and Lifestyle habits.</li>
-                                <li>Utilized Python libraries (Pandas, Scikit-learn) for data processing and model
-                                    training.</li>
-                                <li>Achieved high accuracy in predicting happiness indices based on user data.</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
+            <div class="skill-group">
+              <h3>Data &amp; AI</h3>
+              <ul class="chips">
+                <li>Python</li>
+                <li>Pandas / Scikit-learn</li>
+                <li>Gemini API</li>
+                <li>SQLite / Room</li>
+              </ul>
             </div>
-        </section>
-
-        <!-- Projects Section -->
-        <section id="projects" class="section is-landing-page">
-            <div class="container">
-                <div class="section-title">
-                    <h2>Portfolio</h2>
-                    <p>A selection of projects showcasing creativity problem solving technical growth and real world
-                        impact.</p>
-                </div>
-                <!-- ... existing projects content ... -->
-                <div class="row g-4">
-                    <!-- Project 1: Notes App -->
-                    <div class="col-lg-6 col-md-6">
-                        <a href="https://github.com/Asemeit/NotesApp" target="_blank" class="text-decoration-none">
-                            <div class="card border-0 shadow-sm overflow-hidden h-100">
-                                <div
-                                    style="height: 200px; background-color: #2c2f3f; display: flex; align-items: center; justify-content: center;">
-                                    <i class="bi bi-journal-text text-white display-1"></i>
-                                </div>
-                                <div class="card-body p-4">
-                                    <h5 class="fw-bold">Smart Notes App</h5>
-                                    <p class="text-muted small mb-2">Android / Java</p>
-                                    <p class="card-text small text-secondary">A feature-rich note-taking application for
-                                        Android built with Java and Room database persistence.</p>
-                                </div>
-                            </div>
-                        </a>
-                    </div>
-                    <!-- Project 2: Happiness Index -->
-                    <div class="col-lg-6 col-md-6">
-                        <a href="https://github.com/Alexxongithub/-Predicting-Happiness-Index-from-Digital-and-Lifestyle-Habits-Using-Machine-Learning-"
-                            target="_blank" class="text-decoration-none">
-                            <div class="card border-0 shadow-sm overflow-hidden h-100">
-                                <div
-                                    style="height: 200px; background-color: #2c2f3f; display: flex; align-items: center; justify-content: center;">
-                                    <i class="bi bi-graph-up-arrow text-white display-1"></i>
-                                </div>
-                                <div class="card-body p-4">
-                                    <h5 class="fw-bold">Happiness Predictor</h5>
-                                    <p class="text-muted small mb-2">Machine Learning / Python</p>
-                                    <p class="card-text small text-secondary">Predicting Happiness Index from Digital
-                                        and Lifestyle Habits using advanced ML algorithms.</p>
-                                </div>
-                            </div>
-                        </a>
-                    </div>
-                </div>
+            <div class="skill-group">
+              <h3>Systems &amp; delivery</h3>
+              <ul class="chips">
+                <li>Docker / Kind</li>
+                <li>Kubernetes basics</li>
+                <li>Git / GitHub</li>
+                <li>Vite / Vercel</li>
+                <li>PWA / offline-first</li>
+              </ul>
             </div>
-        </section>
+          </div>
+        </div>
+      </section>
 
-        <!-- Contact Section -->
-        <section id="contact" class="section is-landing-page">
-            <div class="container">
-                <div class="section-title">
-                    <h2>Contact</h2>
-                    <p>Interested in working together let’s connect discuss ideas opportunities and build meaningful solutions..</p>
+      <section class="section" id="work">
+        <div class="container reveal">
+          <p class="section-label">Selected work</p>
+          <h2 class="section-title">Projects with a point of view</h2>
+          <p class="section-lead">
+            Problem → product → stack. Live demos where available.
+          </p>
+          <div class="project-grid">
+            <article class="project featured">
+              <div>
+                <span class="project-tag">PWA · Agriculture</span>
+                <h3>FieldMate</h3>
+                <p>
+                  Offline-first crop disease advisor for smallholder farmers in Uasin Gishu County,
+                  Kenya — built so guidance still works with weak connectivity.
+                </p>
+                <div class="project-links">
+                  <a href="https://github.com/Asemeit/FieldMate" target="_blank" rel="noopener noreferrer">GitHub</a>
                 </div>
-                <div class="row">
-                    <!-- ... existing form ... -->
-                    <div class="col-lg-5 d-flex align-items-stretch">
-                        <div class="info">
-                            <div class="address">
-                                <i class="bi bi-geo-alt"></i>
-                                <h4>Location:</h4>
-                                <p>Nairobi, Kenya</p>
-                            </div>
-                            <div class="email">
-                                <i class="bi bi-envelope"></i>
-                                <h4>Email:</h4>
-                                <p>pasemeit@gmail.com</p>
-                            </div>
-                            <div class="phone">
-                                <i class="bi bi-phone"></i>
-                                <h4>Call:</h4>
-                                <p>+254711368103</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-lg-7 mt-5 mt-lg-0 d-flex align-items-stretch">
-                        <!-- Formspree Contact Form -->
-                        <form action="https://formspree.io/f/xldqqkog" method="POST" class="email-form">
-                            <div class="row">
-                                <div class="form-group col-md-6">
-                                    <label for="name">Your Name</label>
-                                    <input type="text" name="name" class="form-control" id="name" required>
-                                </div>
-                                <div class="form-group col-md-6">
-                                    <label for="name">Your Email</label>
-                                    <input type="email" class="form-control" name="email" id="email" required>
-                                </div>
-                            </div>
-                            <div class="form-group">
-                                <label for="name">Subject</label>
-                                <input type="text" class="form-control" name="subject" id="subject" required>
-                            </div>
-                            <div class="form-group">
-                                <label for="name">Message</label>
-                                <textarea class="form-control" name="message" rows="10" required></textarea>
-                            </div>
-                            <div class="text-center mt-3"><button type="submit" class="btn btn-primary">Send
-                                    Message</button></div>
-                        </form>
-                    </div>
+              </div>
+              <div>
+                <ul class="chips" style="margin-top: 0.5rem">
+                  <li>TypeScript</li>
+                  <li>PWA</li>
+                  <li>Offline-first</li>
+                </ul>
+              </div>
+            </article>
 
-                </div>
+            <article class="project">
+              <span class="project-tag">AI · Education</span>
+              <h3>Lecture-to-Lab</h3>
+              <p>
+                Turns video lectures into interactive coding labs with timelines and knowledge graphs.
+                React, TypeScript, and Google Gemini.
+              </p>
+              <ul class="chips" style="margin-top: 0.85rem">
+                <li>React</li>
+                <li>TypeScript</li>
+                <li>Gemini</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://lecture-to-lab.vercel.app" target="_blank" rel="noopener noreferrer">Live demo</a>
+                <a href="https://github.com/Asemeit/Lecture-to-lab" target="_blank" rel="noopener noreferrer">GitHub</a>
+              </div>
+            </article>
+
+            <article class="project">
+              <span class="project-tag">SaaS · Operations</span>
+              <h3>SIMS</h3>
+              <p>
+                Smart Inventory Management System — cloud web app for businesses to track and manage stock.
+              </p>
+              <ul class="chips" style="margin-top: 0.85rem">
+                <li>TypeScript</li>
+                <li>Web app</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://sims-peach.vercel.app" target="_blank" rel="noopener noreferrer">Live demo</a>
+                <a href="https://github.com/Asemeit/SIMS" target="_blank" rel="noopener noreferrer">GitHub</a>
+              </div>
+            </article>
+
+            <article class="project">
+              <span class="project-tag">Security · Cloud</span>
+              <h3>Cloud Security Lab</h3>
+              <p>
+                Multi-tenant cybersecurity training platform on Kind + Calico: NetworkPolicies, RBAC,
+                Falco, Ingress/WAF, TLS, and HPA for isolated student labs.
+              </p>
+              <ul class="chips" style="margin-top: 0.85rem">
+                <li>Kubernetes</li>
+                <li>Docker</li>
+                <li>Calico / Falco</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/Asemeit" target="_blank" rel="noopener noreferrer">Related work on GitHub</a>
+              </div>
+            </article>
+
+            <article class="project">
+              <span class="project-tag">Fintech · ML</span>
+              <h3>Mobile Money Fraud Detection</h3>
+              <p>
+                Web platform to help mobile money merchants and small businesses spot suspicious activity.
+              </p>
+              <div class="project-links">
+                <a
+                  href="https://github.com/Asemeit/Smart-AI-Mobile-Money-Fraud-detection-system"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >GitHub</a
+                >
+              </div>
+            </article>
+
+            <article class="project">
+              <span class="project-tag">Android · Productivity</span>
+              <h3>Notes App &amp; Focus Quest</h3>
+              <p>
+                Android Notes with Java + SQLite/Room, plus Focus Quest — a gamified Pomodoro RPG timer.
+              </p>
+              <div class="project-links">
+                <a href="https://github.com/Asemeit/NotesApp" target="_blank" rel="noopener noreferrer">NotesApp</a>
+                <a href="https://github.com/Asemeit/Focus-Quest" target="_blank" rel="noopener noreferrer">Focus Quest</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-moss" id="experience">
+        <div class="container reveal">
+          <p class="section-label">Experience &amp; education</p>
+          <h2 class="section-title">Path so far</h2>
+          <p class="section-lead">Academic foundation plus project experience that mimics real delivery.</p>
+
+          <div class="timeline">
+            <article class="timeline-item">
+              <h3>BSc Software Engineering</h3>
+              <p class="meta">United States International University–Africa · Junior year · GPA 3.2</p>
+              <p>Coursework across software design, mobile development, networking, and ML projects.</p>
+            </article>
+            <article class="timeline-item">
+              <h3>Android Developer — Smart Notes App</h3>
+              <p class="meta">Academic project</p>
+              <p>Feature-rich notes app in Java with local persistence (Room/SQLite) and clean UI flows.</p>
+            </article>
+            <article class="timeline-item">
+              <h3>ML project — Happiness Predictor</h3>
+              <p class="meta">Academic project · Python</p>
+              <p>Predictive model on digital/lifestyle habits using Pandas and Scikit-learn.</p>
+            </article>
+          </div>
+
+          <div class="cert-row">
+            <div class="cert">
+              <img src="./cert-networking.png" alt="Cisco Networking certificate" loading="lazy" />
+              <div>
+                <h4>Cisco Networking</h4>
+                <p>Cisco Networking Academy</p>
+              </div>
             </div>
-        </section>
+            <div class="cert">
+              <img src="./cert-python.png" alt="Python Essentials certificate" loading="lazy" />
+              <div>
+                <h4>Python Essentials 1</h4>
+                <p>Cisco Networking Academy</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
 
+      <section class="section" id="reviews">
+        <div class="container reveal">
+          <p class="section-label">Reviews</p>
+          <h2 class="section-title">What people say — and leave your own</h2>
+          <p class="section-lead">
+            Approved reviews show publicly. New submissions appear here as pending on your device and
+            are emailed to me for approval.
+          </p>
+
+          <div class="reviews-layout">
+            <div>
+              <div class="review-list" id="review-list" aria-live="polite"></div>
+            </div>
+
+            <form class="review-form" id="review-form" novalidate>
+              <h3>Leave a review</h3>
+              <p>Worked with me on a class project, internship, or collab? I’d love your feedback.</p>
+              <div class="form-grid two">
+                <label>
+                  Your name
+                  <input name="name" type="text" required maxlength="80" autocomplete="name" placeholder="Alex Kimani" />
+                </label>
+                <label>
+                  Your role / relation
+                  <input name="role" type="text" required maxlength="80" placeholder="Teammate · USIU project" />
+                </label>
+              </div>
+              <div class="form-grid" style="margin-top: 0.85rem">
+                <label>
+                  Rating
+                  <select name="rating" required>
+                    <option value="5">5 — Excellent</option>
+                    <option value="4">4 — Great</option>
+                    <option value="3">3 — Good</option>
+                    <option value="2">2 — Fair</option>
+                    <option value="1">1 — Poor</option>
+                  </select>
+                </label>
+                <label>
+                  Review
+                  <textarea name="message" required maxlength="600" placeholder="What was it like working together?"></textarea>
+                </label>
+              </div>
+              <button class="btn btn-ember" type="submit" style="margin-top: 1rem">Submit review</button>
+              <p class="form-status" id="review-status" role="status"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-ink" id="contact">
+        <div class="container reveal">
+          <p class="section-label">Contact</p>
+          <h2 class="section-title">Let’s build something useful</h2>
+          <p class="section-lead">
+            Internships, junior roles, freelance UI/web work, or collaboration — say hello.
+          </p>
+
+          <div class="contact-grid">
+            <div class="contact-card">
+              <h3>Reach me directly</h3>
+              <p><a href="mailto:pasemeit@gmail.com">pasemeit@gmail.com</a></p>
+              <p style="margin-top: 0.5rem"><a href="tel:+254711368103">+254 711 368 103</a></p>
+              <p style="margin-top: 0.5rem">Nairobi, Kenya</p>
+              <div class="socials">
+                <a class="btn btn-ghost" style="color: #eef3ef; border-color: rgba(238,243,239,0.25)" href="https://github.com/Asemeit" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a class="btn btn-ghost" style="color: #eef3ef; border-color: rgba(238,243,239,0.25)" href="mailto:pasemeit@gmail.com">Email</a>
+              </div>
+            </div>
+
+            <form class="review-form" id="contact-form" novalidate style="background: rgba(255,255,255,0.04); border-color: rgba(215,228,220,0.12); color: #eef3ef">
+              <h3 style="color: #eef3ef">Send a message</h3>
+              <p style="color: rgba(215,228,220,0.7)">I’ll get back as soon as I can.</p>
+              <div class="form-grid two">
+                <label style="color: #d7e4dc">
+                  Name
+                  <input name="name" type="text" required maxlength="80" autocomplete="name" />
+                </label>
+                <label style="color: #d7e4dc">
+                  Email
+                  <input name="email" type="email" required maxlength="120" autocomplete="email" />
+                </label>
+              </div>
+              <div class="form-grid" style="margin-top: 0.85rem">
+                <label style="color: #d7e4dc">
+                  Subject
+                  <input name="subject" type="text" required maxlength="120" />
+                </label>
+                <label style="color: #d7e4dc">
+                  Message
+                  <textarea name="message" required maxlength="2000"></textarea>
+                </label>
+              </div>
+              <button class="btn btn-ember" type="submit" style="margin-top: 1rem">Send message</button>
+              <p class="form-status" id="contact-status" role="status"></p>
+            </form>
+          </div>
+        </div>
+      </section>
     </main>
 
-    <script type="module" src="./src/js/main.js"></script>
-</body>
+    <footer class="site-footer">
+      <div class="container">
+        <span>© <span id="year"></span> Precious Asemeit</span>
+        <span>Software Engineer · Nairobi</span>
+      </div>
+    </footer>
 
+    <script type="module" src="/src/main.js"></script>
+  </body>
 </html>
